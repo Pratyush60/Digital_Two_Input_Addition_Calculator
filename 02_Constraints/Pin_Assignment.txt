@@ -1,0 +1,16 @@
+Signal	          Purpose	                    Direction
+A	      First push button	                     Input
+B	     Second push button	                     Input
+sum	          Sum LED	                     Output
+sum_en	     Sum output enable	               Output enable control
+carry	          Carry LED	                     Output
+carry_en     Carry output enable	       Output enable control
+
+
+
+
+Signal	Board pin label
+A	F7
+B	F1
+sum	F17
+carry	F18
