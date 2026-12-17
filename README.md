@@ -104,7 +104,7 @@ the AND gate generates the Carry output.
 
 ## Hardware Prototype
 
-![Hardware Setup](06_Hardware/Hardware_Setup.jpg)
+![Hardware Setup](06_Hardware/Hardware_Setup.jpeg)
 
 ## Expected Hardware Outputs
 
@@ -117,19 +117,19 @@ the AND gate generates the Carry output.
 
 ### Input 00
 
-![Input 00](06_Hardware/Input_00.jpg)
+![Input 00](06_Hardware/Input_00.jpeg)
 
 ### Input 01
 
-![Input 01](06_Hardware/Input_01.jpg)
+![Input 01](06_Hardware/Input_01.jpeg)
 
 ### Input 10
 
-![Input 10](06_Hardware/Input_10.jpg)
+![Input 10](06_Hardware/Input_10.jpeg)
 
 ### Input 11
 
-![Input 11](06_Hardware/Input_11.jpg)
+![Input 11](06_Hardware/Input_11.jpeg)
 
 ## YouTube Video Demonstration
 
