@@ -155,7 +155,7 @@ the AND gate generates the Carry output.
 | Group Leader| Pratyushranjan Satpathy |
 | Member 2 | Samar Deep Raj |
 | Member 3 | Aditya Prasad Bhuyan |
-| Member 3 | Md.Zaid |
+| Member 4 | Md.Zaid |
 
 ## Conclusion
 
