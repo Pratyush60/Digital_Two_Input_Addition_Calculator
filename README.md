@@ -100,7 +100,7 @@ the AND gate generates the Carry output.
 
 ## Simulation Waveform
 
-![Simulation Waveform](05_Simulation/Simulation_Waveform.png)
+![Simulation Waveform](05_Simulation/Simulation_waveform.png)
 
 ## Hardware Prototype
 
