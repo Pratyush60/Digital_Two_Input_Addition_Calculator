@@ -6,7 +6,7 @@
 |---|---|
 | Course | FPGA Programming for IoT |
 | Course Code | CSE 2596 |
-| Project Number | 10 |
+| Project Number | 4 |
 | Institution | Siksha 'O' Anusandhan |
 | FPGA Board | Vicharak Shrike Lite RP2040 |
 | Digital Concept | Half Adder |
